@@ -1,0 +1,10 @@
+{
+  "name": "slipstream",
+  "private": true,
+  "type": "module",
+  "description": "A single-seater racing car on a made-up circuit, driven from the cockpit or from behind, in the browser. No AI.",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "serve": "python3 -m http.server 8794"
+  }
+}
